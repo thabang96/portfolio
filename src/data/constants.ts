@@ -1,0 +1,43 @@
+export const SUBJECTS = [
+  'English',
+  'Afrikaans',
+  'Mathematics',
+  'Mathematical Literacy',
+  'Physical Sciences',
+  'Life Sciences',
+  'Geography',
+  'History',
+  'Accounting',
+  'Business Studies',
+  'Economics',
+  'Life Orientation',
+  'Information Technology',
+  'Computer Applications Technology',
+  'Visual Arts',
+  'Music',
+  'Dramatic Arts',
+  'Design',
+  'Civil Technology',
+  'Electrical Technology',
+  'Mechanical Technology',
+  'Engineering Graphics and Design',
+  'Agricultural Sciences',
+  'Consumer Studies',
+  'Hospitality Studies',
+  'Tourism'
+];
+
+export const CAREER_INTERESTS = [
+  'Engineering',
+  'Medicine & Health Sciences',
+  'Business & Commerce',
+  'Education',
+  'Law & Legal Studies',
+  'Information Technology',
+  'Natural Sciences',
+  'Arts & Humanities',
+  'Social Sciences',
+  'Architecture & Built Environment',
+  'Agriculture & Veterinary Science',
+  'Communications & Media'
+];
